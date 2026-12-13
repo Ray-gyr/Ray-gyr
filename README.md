@@ -9,7 +9,7 @@ I'm a CS student at UCLA who builds full-stack apps around AI agents, from the i
 
 ### AI-Driven Lab Automation Platform
 
-Lab members tell a robot arm what to do with their sample plates in plain English, and the system turns that into a checked run between the lab's instruments. The language model plans the steps and is never trusted with a coordinate, and in testing every unsafe plan was stopped before the arm moved (17 of 17).
+Lab members tell a robot arm what to do with their sample plates in plain English, and the system turns that into a checked run between the lab's instruments. The language model plans the steps and is never trusted with a coordinate, and in testing every unsafe plan was stopped before the arm moved.
 
 ### AI-Powered Story Engine
 
