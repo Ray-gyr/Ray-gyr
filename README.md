@@ -13,11 +13,11 @@ Lab members tell a robot arm what to do with their sample plates in plain Englis
 
 ### AI-Powered Story Engine
 
-An interactive story engine that stays consistent across 300+ turns, so the world doesn't quietly rewrite itself halfway through a session. On a benchmark I built, correct answers about past events went from 32% to 91%, mostly because the writer finally got to read the original passages behind its memories.
+An interactive story engine that keeps the world's facts consistent across 300+ turns. On a benchmark I built, correct answers about past events went from 32% to 91%, mostly by giving the writer the original passages behind its memories.
 
 ### VINdicated Map
 
-A map that tells car buyers in LA and Orange County which dealerships keep drawing the same complaints, with 94% of held-out reviews classified exactly right. Every flag quotes a real customer word for word, and code checks each quote against the original review, so nobody has to take the model's word for it.
+A map that tells car buyers in LA and Orange County which dealerships keep drawing the same complaints, with 94% of held-out reviews classified exactly right. Every flag quotes the customer word for word, and code checks each quote against the original review.
 
 ## Skills
 
