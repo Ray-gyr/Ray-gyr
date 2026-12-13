@@ -29,7 +29,7 @@ A map that tells car buyers in LA and Orange County which dealerships keep drawi
 
 ## Looking for
 
-Roles in agentic AI and full-stack engineering. If you're hiring for one, say hi on LinkedIn.
+Roles in agentic AI and full-stack engineering. If you're hiring for one, I'd love to chat.
 
 ## Links
 
